@@ -109,7 +109,7 @@
     "find-unused-sass-variables": "^2.0.0",
     "glob": "^13.0.6",
     "hammer-simulator": "0.0.1",
-    "hugo-bin": "^0.62.3",
+    "hugo-bin": "^0.169.1",
     "ip": "^2.0.1",
     "jquery": "^3.5.1",
     "karma": "^6.4.4",
